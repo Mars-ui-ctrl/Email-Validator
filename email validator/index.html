@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EValidator - Email Validator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome 6 (latest free version) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <i class="fa-solid fa-envelope logo-icon"><span class="logo" style="cursor: default;">EValidator</span></i>
+
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        <div class="container">
+            <h1>Enter your Email to validate</h1>
+            <form action="/submit" method="post">
+                <!-- Text input for username -->
+                <label for="email">Email:</label>
+                <input type="email" id="username" name="email" placeholder="Enter your email address" required style="width: 15vw;">
+                <br><br>
+
+                <!-- Submit button -->
+                <input type="submit" value="Submit" class="button"
+                    style="box-shadow: 0 10px 20px -5px rgba(252, 253, 252, 0.981); border-radius: 14px;">
+            </form>
+        </div>
+        <div id="result-box">
+            <h2>Validation Result</h2>
+            <div id="result">
+
+            </div>
+
+        </div>
+
+    </main>
+    <footer>
+        &copy; 2025 EValidator. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>

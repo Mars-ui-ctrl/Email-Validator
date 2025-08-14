@@ -1,0 +1,161 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: rgb(231, 215, 195);
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    /* background-color: rgba(0, 0, 0, 0.4); */
+    background: linear-gradient(rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.3));
+    backdrop-filter: blur(10px);
+    /* border: 1px solid rgba(255, 255, 255, 0.1); */
+    /* border-radius: 10px; */
+    color: white;
+    font-weight: bold;
+
+}
+
+nav ul {
+    display: flex;
+
+}
+
+nav ul li {
+    list-style: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+
+nav ul li a:hover {
+    opacity: .7;
+}
+
+.logo {
+    padding: 10px 20px;
+}
+
+main {
+    min-height: 90vh;
+    padding: 10px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.container {
+    padding: 20px;
+    max-width: 80vw;
+    margin: auto;
+    text-align: center;
+
+}
+
+.container h1 {
+    cursor: default;
+    position: relative;
+}
+
+.container h1::after {
+    content: "";
+    width: 30%;
+    transform: translateX(115%);
+    border-radius: 2px;
+    position: absolute;
+    left: 0;
+    height: 1px;
+    background-color: rgb(0, 0, 0);
+    bottom: 0;
+
+}
+
+.container form {
+    padding: 10px 0px;
+    margin-top: 30px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3));
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 2px 4px 10px rgba(10, 10, 10, 0.5);
+
+}
+
+.container form input {
+    color: black;
+    /* width: 20vw; */
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 3px;
+    outline: none;
+    border: none;
+    box-shadow: 0 4px 8px rgba(201, 201, 201, 0.3);
+
+}
+
+@media screen and (max-width: 600px) {
+    nav ul li {
+        padding: 10px 10px;
+        font-size: small;
+    }
+
+}
+
+.fa-solid {
+    padding-left: 10px;
+    font-size: 24px;
+
+}
+
+.button {
+    font-size: 16px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.button:active {
+    transform: scale(.9);
+    opacity: .7;
+}
+#result-box{
+    padding: 20px;
+    align-items: center;
+}
+#result{
+    display: none;
+    background-color: rgb(213, 233, 251);
+    max-width: 30vw;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgb(255, 255, 255);
+
+}
+#result div::first-letter{
+    text-transform: uppercase;
+}
